@@ -1,0 +1,1 @@
+Creative Biogene contributes to genetic editing services comprising from eukaryotes to prokaryotes genome engineering. We also offer comprehensive solutions for genome engineering of [Omega-3-Producing Strain](https://microbiosci.creative-biogene.com/omega-3-producing-strain-engineering.html). Corresponding technologies which we are expert in are followed.
