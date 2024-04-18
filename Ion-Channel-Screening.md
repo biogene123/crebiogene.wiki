@@ -1,0 +1,2 @@
+Creative Biogene has generated an extensive panel of [Ion Channel Screening](https://www.creative-biogene.com/Services/Drug-Discovery-Services/Ion-Channel-Screening-Assays.html) assays comprising more than 80 ion channel targets and over 200 ion channel assays. In terms of conventional patch clamp electrophysiology, automated electrophysiology, and fluorescence assays, Creative Biogene can offer a wide range of binding and functional assays for ion channel assays to quickly and accurately provide results for drug discovery.
+
