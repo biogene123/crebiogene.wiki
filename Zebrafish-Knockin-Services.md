@@ -1,0 +1,2 @@
+Creative Biogene provides customized zebrafish knockin model services, including sgRNA design, vector construction, final [knock in zebrafish generation](https://zebrafish.creative-biogene.com/zebrafish-knockin-service.html), screening and identification service. Combining the advantages of zebrafish and the CRISPR/Cas9 system, we will provide a valuable tool for streamlining the generation of zebrafish models mimicking human disease, the validation of novel drug targets and the discovery of new therapeutics.
+
