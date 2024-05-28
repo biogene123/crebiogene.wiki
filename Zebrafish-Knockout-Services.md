@@ -1,0 +1,2 @@
+Creative Biogene provides customized [zebrafish knockout model](https://zebrafish.creative-biogene.com/zebrafish-knockout-service.html) building services, including expert research design, in vitro sgRNA design synthesis, CRISPR vector construction and final zebrafish, allowing you to precisely control the expression of target genes in zebrafish. Our zebrafish knockout services will help advance your developmental and reproductive research, disease research, preclinical drug discovery and toxicology programs.
+
